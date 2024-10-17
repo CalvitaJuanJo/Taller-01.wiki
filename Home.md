@@ -12,4 +12,24 @@ Paso 1.- Clonar (git clone) el repositorio en sus máquinas personales; usar git
 Paso 2.- Crear un proyecto con el IDE de programación Netbeans, llamado proyecto01, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
 ![image](https://github.com/user-attachments/assets/29f35d45-039a-4d63-874c-6d92724314ac)
 
-Paso 3.- 
+Paso 3.- En la clase Java (.java) creada mediante el proyecto de Netbeans, agregar el siguiente texto, para que se presente dicha información al ejecutar el programa:
+
+Ejemplo básico de Java
+Versionado a través de Git
+Manejado desde GitHub
+Recuerde usar la sentencia
+
+System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado desde GitHub");
+![image](https://github.com/user-attachments/assets/a6c6829a-e879-45a7-b330-cd914ceadd6a)
+
+Paso 4.- Regresar al git-bash (verificar que estemos dentro de la carpeta clonada, pwd)
+![image](https://github.com/user-attachments/assets/26a3a50c-69af-458d-b01e-14e0e95436ad)
+
+Paso 5.- Ejecutar el comando
+
+git status
+
+Analizar la salida en consola
+![image](https://github.com/user-attachments/assets/2472ff10-0c17-4e65-b7cd-14ce85156421)
+
+Paso 6.- 
