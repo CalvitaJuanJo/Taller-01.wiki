@@ -32,4 +32,13 @@ git status
 Analizar la salida en consola
 ![image](https://github.com/user-attachments/assets/2472ff10-0c17-4e65-b7cd-14ce85156421)
 
-Paso 6.- 
+Paso 6.- Ejecutar el comando
+
+git add .
+![image](https://github.com/user-attachments/assets/53bf41e9-aa13-4208-83a3-7ab1323ee358)
+
+Paso 7.- Ejecutar el comando
+
+git commit -a -m "primer commit" 
+
+
