@@ -48,7 +48,27 @@ git push
 ![image](https://github.com/user-attachments/assets/e7c8ef48-6eb3-4d0a-9167-76ad8f892288)
 
 Paso 9.- Verificar que el repositorio en su cuenta de GitHub esté actualizado
-![image](https://github.com/user-attachments/assets/e26ac2e9-ac5a-401e-b971-620c55f959a0)
+![image](https://github.com/user-attachments/assets/19615f69-c8d5-4620-828a-ab408bbc42c8)
+
+Paso 10.- Modificar la clase de Java creada en el proyecto de Netbeans, con el siguiente texto, para que se muestre cuando se ejecute el programa:
+![image](https://github.com/user-attachments/assets/5797c06d-c79b-4d71-bc38-df49010479c6)
+
+Paso 11.- Ejecutar el comando
+![image](https://github.com/user-attachments/assets/1f2d416a-9587-4156-a6b8-21e7f0e9e03f)
+
+Paso 12.- Ejecutar el comando
+![image](https://github.com/user-attachments/assets/3a66190f-27a2-41ac-a1de-47acb5258517)
+
+Paso 13.- Ejecutar el comando
+![image](https://github.com/user-attachments/assets/80d554a5-5071-4b1c-baa3-625f5558eff0)
+
+Paso 14.- Verificar que el repositorio en su cuenta de github esté actualizado.
+
+
+
+
+
+
 
 
 
