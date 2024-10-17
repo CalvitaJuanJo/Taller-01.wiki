@@ -87,6 +87,19 @@ Paso 18.- Ejecutar el comando
 
 ![image](https://github.com/user-attachments/assets/304c025d-a4e3-433d-b8fe-dae0ffbee41a)
 
+Paso 19.- Ejecutar el comando
+
+![image](https://github.com/user-attachments/assets/0c5fb05e-3b13-4ab1-9918-0183f0eef8f4)
+
+Paso 20.- Ejecutar el comando
+
+![image](https://github.com/user-attachments/assets/978e5d40-7f40-488d-9210-816a9058e464)
+
+Paso 21.-
+
+
+
+
 
 
 
