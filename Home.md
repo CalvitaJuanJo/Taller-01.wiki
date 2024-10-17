@@ -40,5 +40,11 @@ git add .
 Paso 7.- Ejecutar el comando
 
 git commit -a -m "primer commit" 
+![image](https://github.com/user-attachments/assets/3774dcd4-d7da-425e-91aa-b1ffbb2c0f72)
+
+Paso 8.- Ejecutar el comando
+
+git push
+![image](https://github.com/user-attachments/assets/e7c8ef48-6eb3-4d0a-9167-76ad8f892288)
 
 
