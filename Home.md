@@ -95,22 +95,10 @@ Paso 20.- Ejecutar el comando
 
 ![image](https://github.com/user-attachments/assets/978e5d40-7f40-488d-9210-816a9058e464)
 
-Paso 21.-
+Paso 21.- Ejecutar el comando
 
+![image](https://github.com/user-attachments/assets/e0e69287-2130-4797-90a5-0079ee6bfa37)
 
+Paso 22.- Verificar que el repositorio en su cuenta de github esté actualizado.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![image](https://github.com/user-attachments/assets/2ab08038-2bde-4b0b-81d9-4f2632038038)
